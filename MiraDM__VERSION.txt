@@ -1,0 +1,1 @@
+MiraDM 5.1.1 — áreas administrativas com abertura direta pelo menu oculto do MiraFriends; sessão validada pelo MiraServer

@@ -1,0 +1,18 @@
+MIRAFRIENDS REVOLUTION 4.5.0 — SITE WEB (TODOS OS ARQUIVOS NA RAIZ)
+
+Este pacote é o FRONTEND estático do MiraFriends, não o servidor/API.
+
+PUBLICAÇÃO NO RENDER PELO ANDROID:
+1. Extraia este ZIP no Android.
+2. Crie um NOVO repositório GitHub para o site (não use o repositório do servidor).
+3. Envie todos os arquivos extraídos para a raiz do repositório.
+4. No Render, abra New > Static Site e conecte esse repositório.
+5. Build Command: deixe vazio.
+6. Publish Directory: .
+7. Conclua a publicação. Não altere nem substitua o Web Service da API atual.
+
+A API existente continua configurada em mf-cloud-config.js. Caso o backend restrinja CORS, adicione a URL pública do novo Static Site à lista de origens permitidas do serviço de API.
+
+IPHONE: abra a URL do site no Safari > Compartilhar > Adicionar à Tela de Início. Isso instala uma PWA; não gera um IPA nativo.
+
+Os nomes assets__... e MiraDM__... são intencionais: substituem as subpastas para deixar todos os arquivos na raiz do ZIP.

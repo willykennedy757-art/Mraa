@@ -1,0 +1,70 @@
+{
+  "name": "MiraDM client + admin panel",
+  "version": "5.1.1",
+  "api_version": "5.0.1",
+  "all_files_in_zip_root": true,
+  "friendship_required_for_new_messages": true,
+  "official_account_badge": "✦ Conta oficial",
+  "files": [
+    {
+      "path": "MiraDM__admin__index.html",
+      "size_bytes": 58316,
+      "sha256": "bf74d88bd5b3495496f9a8162564c46e8c808f2ba517867e8c2115092b8b43db"
+    },
+    {
+      "path": "MiraDM__index.html",
+      "size_bytes": 7310,
+      "sha256": "a7578569c764ad6c263d24b720d90de3be0b362a38a20e97039fb3eec3daf3be"
+    },
+    {
+      "path": "MiraDM__app.js",
+      "size_bytes": 37009,
+      "sha256": "aff0390dc004a6fb9e23b2a81176ce39cd54bfb4c48ea1b06480b2e605660337"
+    },
+    {
+      "path": "MiraDM__app.css",
+      "size_bytes": 16290,
+      "sha256": "e616cd53f911b906b693fb086081f1115352c1fea70d996a7eb4537340e09875"
+    },
+    {
+      "path": "MiraDM__mf-cloud-config.js",
+      "size_bytes": 334,
+      "sha256": "7def5937fcf4d55c2bef2d00fe408da8c04d931765e852c4d990d125aff6bbdb"
+    },
+    {
+      "path": "MiraDM__manifest.webmanifest",
+      "size_bytes": 709,
+      "sha256": "e1ebb3f1c55de1d0828404f9f97150036d25f84b3c2d4e0265fbdb09ea3f330e"
+    },
+    {
+      "path": "MiraDM__assets__icon.svg",
+      "size_bytes": 597,
+      "sha256": "1e34ac2763a56474fe86629a95babf8479ab528284755c7cc13b0da5a098dac6"
+    },
+    {
+      "path": "MiraDM__assets__logo.svg",
+      "size_bytes": 492,
+      "sha256": "27c8b510c7e0749986cc5ea1b018e662f0b653eabe10b9ef7b94cfc23d1e5a31"
+    },
+    {
+      "path": "MiraDM__assets__pwa-192.png",
+      "size_bytes": 16880,
+      "sha256": "826a5a34e4afd7732194bf9f89a5aab151aec34a9a5a69c6d40bb15f1a758e05"
+    },
+    {
+      "path": "MiraDM__assets__pwa-512.png",
+      "size_bytes": 49909,
+      "sha256": "83a9878b07ac63c8a7e7c9f66e8f0780d36b3076809ec08dca51da95baab7a49"
+    },
+    {
+      "path": "MiraDM__VERSION.txt",
+      "size_bytes": 126,
+      "sha256": "c1dd331383ecc5cf7111401f96bddfc86fb5cc23ee13837a3de28c04a45508b8"
+    },
+    {
+      "path": "MiraDM__README.md",
+      "size_bytes": 1502,
+      "sha256": "dad826f4e6ed9cbc5c000afc344c4daecddc3ac3e129038f87faf703b3614ecf"
+    }
+  ]
+}
